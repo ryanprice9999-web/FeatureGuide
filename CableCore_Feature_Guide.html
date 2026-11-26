@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CableCore - Complete Feature Guide & User Manual</title>
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #22c55e;
+            --border: #334155;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        .version-badge {
+            display: inline-block;
+            background-color: rgba(56, 189, 248, 0.1);
+            color: #38bdf8;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 12px;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        section {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 28px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #38bdf8;
+            margin-top: 0;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 16px;
+            color: #cbd5e1;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #e2e8f0;
+        }
+
+        li strong {
+            color: #38bdf8;
+        }
+
+        .badge-pro {
+            background-color: rgba(234, 179, 8, 0.15);
+            color: #fde047;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 700;
+            border: 1px solid rgba(234, 179, 8, 0.3);
+            text-transform: uppercase;
+        }
+
+        .code-inline {
+            background-color: #0f172a;
+            color: #38bdf8;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>CableCore - Complete Feature Guide</h1>
+        <div class="subtitle">Comprehensive User Manual & Technical Reference for Structured Cabling & Site Closeouts</div>
+        <div class="version-badge">Android Platform | Version 1.0 (2026 Build)</div>
+    </header>
+
+    <section>
+        <h2>1. Executive Overview</h2>
+        <p>CableCore is an enterprise-grade Android application engineered specifically for low-voltage contractors, structured cabling technicians, telecommunication engineers, and field project managers. It replaces paper pull logs, disconnected spreadsheets, and manual site walkthroughs with a unified, real-time mobile database.</p>
+    </section>
+
+    <section>
+        <h2>2. Account Profiles & Technician Credentials</h2>
+        <p>Your technician profile acts as your digital identity and audit signature across the entire application.</p>
+        <ul>
+            <li><strong>What it does:</strong> Tracks individual technician credentials, email addresses, company names, certifications, and portfolio items.</li>
+            <li><strong>Why it matters:</strong> Every cable run installed, terminated, tested, or certified, and every blueprint pin dropped, automatically records your technician signature for complete accountability.</li>
+            <li><strong>How to use it:</strong> Navigate to the <strong>Profile</strong> tab. Tap <strong>Edit Profile</strong> to enter your Name, Company, Employee ID, Email, and Certifications. Upload certification badge photos or portfolio work.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Sites & Locations Management</h2>
+        <p>Site and Location management forms the hierarchical backbone of CableCore.</p>
+        <ul>
+            <li><strong>Site Level:</strong> Represents a commercial building, hospital, or corporate campus. Stores site codes, company names, GPS coordinates, and overall project status.</li>
+            <li><strong>Location Level:</strong> Represents specific telecommunications rooms or floors within a site (e.g., MDF Basement, IDF-1 Floor 2).</li>
+            <li><strong>Operational Dashboard:</strong> Displays live progress bars for tasks and certified cable runs across the site.</li>
+            <li><strong>How to use it:</strong> On the Sites screen, tap <span class="code-inline">+</span> to create a new Site. Tap into a Site to view its Locations. Tap <span class="code-inline">+</span> under Locations to add room or floor locations. Enable Edit Mode in the top app bar to rename, archive, or delete sites.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Cable Runs & Group Management (The Core Engine)</h2>
+        <p>CableCore tracks every cable run through four verified milestones: Installed, Terminated, Tested, and Certified.</p>
+        <ul>
+            <li><strong>Single Run Creation:</strong> Add individual cable runs with custom names (e.g., <span class="code-inline">C-101</span>), groups (e.g., <span class="code-inline">IDF-A</span>), cable types/vendors (e.g., <span class="code-inline">CommScope Cat6</span>), notes, and photos.</li>
+            <li><strong>Batch Generation:</strong> Automatically generate up to hundreds of numbered cable runs at once using prefix, start number, and count or end number.</li>
+            <li><strong>Quick Status Toggling:</strong> Tap <span class="code-inline">INSTALLED</span>, <span class="code-inline">TERM</span>, or <span class="code-inline">TEST</span> on any cable run row to instantly update its status.</li>
+            <li><strong>Group Organization:</strong> Cable runs are grouped into collapsible accordion folders. Rename, delete, or generate group-specific reports with one tap.</li>
+            <li><strong>CSV Label Extraction:</strong> Tap the Table/CSV icon on any cable group to export label data (<span class="code-inline">Cable ID, Group, Type, Status, Notes</span>) into a CSV file in your Downloads folder.</li>
+            <li><strong>Batch Status Certification:</strong> Select multiple cable runs in batch mode to certify all selected runs simultaneously.</li>
+            <li><strong>Flagging / Red Flags:</strong> Apply red flags with custom reason codes (e.g., <em>"Bend radius exceeded"</em>) to alert lead technicians.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Comms Cabinet Layout Designer (Rack Elevations) <span class="badge-pro">PRO</span></h2>
+        <p>A visual 2D rack elevation designer that lets technicians model comms racks and patch panel port assignments.</p>
+        <ul>
+            <li><strong>Cabinet Sizing:</strong> Supports rack heights from <strong>6U up to 48U</strong>.</li>
+            <li><strong>Equipment Mounting:</strong> Mount Switches, Patch Panels, Brush Panels, Fibre Panels, Routers, Firewalls, UPS units, Servers, PDUs, and Custom Named Tech.</li>
+            <li><strong>Custom Naming:</strong> Assign custom names to all hardware items (mandatory except for Brush Panels).</li>
+            <li><strong>U-Height & Position:</strong> Configure equipment height (1U, 2U, etc.) and starting U slot position.</li>
+            <li><strong>Port Count Configuration:</strong> Configure exact port counts (e.g., 24 or 48 ports) on switches, patch panels, and fibre panels.</li>
+            <li><strong>Port Assignment Engine:</strong> Open the Port Management Dialog on any equipment item to assign specific cable runs from across the site to individual ports (Port 1 to N).</li>
+            <li><strong>Visual Rack View:</strong> Renders a color-coded vertical rack elevation from the cabinet size down to 1U.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>6. Floor Plans & Blueprint Pin Dropping</h2>
+        <p>Map cable drops directly onto architectural blueprints and floor plan images.</p>
+        <ul>
+            <li><strong>Floor Plan Upload:</strong> Upload blueprint images with custom titles and notes.</li>
+            <li><strong>Interactive Pin Dropping:</strong> Enable Edit Mode, long-press anywhere on the blueprint image, and select a cable run to drop a pin on that exact coordinate.</li>
+            <li><strong>Color-Coded Pins:</strong> Pins display Orange for uncertified runs and Green for certified runs.</li>
+            <li><strong>Full-Screen Zoom & Pan:</strong> Tap any floor plan card to zoom, pan, and tap pins to view cable run details.</li>
+            <li><strong>Blueprint Drawing Tool:</strong> Built-in annotation editor allows drawing notes directly on floor plan images.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>7. Fluke Networks & LinkWare CSV / PDF Integration <span class="badge-pro">PRO</span></h2>
+        <p>Automates test result ingestion from Fluke Networks meters and links official PDF test certificates.</p>
+        <ul>
+            <li><strong>CSV Test Result Import:</strong> Import Fluke LinkWare CSV exports into a location to automatically match cable IDs, update certification status, and record headroom (dB) and length (ft/m).</li>
+            <li><strong>PDF Certificate Attachment:</strong> Attach Fluke PDF test reports to cable run groups. Certified runs display a green PDF badge that opens the official PDF certificate with one tap.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>8. Cross-Location Cable Linking & Full State Synchronization</h2>
+        <p>Connects two ends of the same physical cable running between different telecommunications rooms.</p>
+        <ul>
+            <li><strong>Automatic Name Matching:</strong> If a cable run with the exact same name exists in different locations on the same site, CableCore links them together.</li>
+            <li><strong>Port Writing Display:</strong> Displays <span class="code-inline">🔌 Cabinet Name, U#, Device, Port #</span> on the cable run item.</li>
+            <li><strong>Cross-Location Badge:</strong> Displays <span class="code-inline">🔗 Other End: [Location Name]</span> on the cable run item.</li>
+            <li><strong>Real-Time State Sync:</strong> Updating status markers (Installed, Terminated, Tested), attaching photos, adding notes, or setting red flags on one end instantly synchronizes across all linked ends in the site.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>9. Professional Sign-Off Reports & Handover Package Export <span class="badge-pro">PRO</span></h2>
+        <p>Generates commercial deliverables for general contractors and building owners.</p>
+        <ul>
+            <li><strong>Client Closeout PDF Reports:</strong> Tap the Verified icon in top bar to enter scope, client name, report type, and capture a live touchscreen signature for an official PDF report.</li>
+            <li><strong>Handover ZIP Package Export:</strong> On the Sites screen, tap the Handover icon to package all floor plans, comms cabinet rack elevations, Fluke PDF reports, and cable logs into a shareable ZIP archive.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>10. Task Queue, Safety Folders & Knowledge Base</h2>
+        <p>Additional project management tools built directly into the mobile workflow.</p>
+        <ul>
+            <li><strong>Task Queue:</strong> Manage punch-list items by priority (High, Medium, Low), location, materials required, and completion photos.</li>
+            <li><strong>Safety Folders:</strong> Store daily safety briefs, Job Safety Analyses (JSAs), and OSHA compliance photos.</li>
+            <li><strong>Knowledge Base Notes:</strong> Keep pin-outs, vendor specifications, color codes, and technical documentation with media attachments.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>11. Microsoft OneDrive Cloud Sync & Team Collaboration <span class="badge-pro">PRO</span></h2>
+        <p>Multi-device cloud synchronization powered by Microsoft Entra ID (MSAL) and Microsoft Graph REST APIs.</p>
+        <ul>
+            <li><strong>OneDrive Authentication:</strong> Authenticate securely via Microsoft account with <span class="code-inline">Files.ReadWrite</span> permissions.</li>
+            <li><strong>Team Master Keys:</strong> Team Captains generate a Master Key based on their OneDrive folder ID, allowing field technicians to join and sync projects across devices.</li>
+            <li><strong>Offline Sync Queue & Conflict Resolution Inspector:</strong> Dedicated <span class="code-inline">ConflictResolutionScreen</span> detects offline merge conflicts when multiple technicians edit the same item, providing 1-tap "Keep Local" or "Keep Cloud" resolution.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>12. Pro Paywall & Subscription Licensing</h2>
+        <p>Gates advanced commercial features (Comms Cabinet Designer, Fluke Ingestion, Handover Packages, Closeout Reports, OneDrive Team Sync) behind Google Play Billing or Team Master Keys.</p>
+    </section>
+
+    <footer>
+        &copy; 2026 CableCore Mobile Platform. All rights reserved.
+    </footer>
+</div>
+
+</body>
+</html>
